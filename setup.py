@@ -1,3 +1,9 @@
+#!/usr/bin/env python3
+"""
+OpenClaw ICMS - Intelligent Context Management System
+Setup script
+"""
+
 from setuptools import setup, find_packages
 
 with open("README.md", "r", encoding="utf-8") as fh:
@@ -5,8 +11,8 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="openclaw-icms",
-    version="1.0.0",
-    author="曹文轩 (Cao Wenxuan)",
+    version="2.0.0",
+    author="Cao Wenxuan",
     author_email="caowenxuan@shhxhnet.com",
     description="Intelligent Context Management System for OpenClaw",
     long_description=long_description,
@@ -27,7 +33,7 @@ setup(
     ],
     python_requires=">=3.8",
     install_requires=[
-        "sqlite3",
+        "watchdog>=2.0.0",
     ],
     entry_points={
         "console_scripts": [
