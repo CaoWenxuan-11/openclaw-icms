@@ -11,7 +11,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="openclaw-icms",
-    version="2.0.0",
+    version="1.0.1",
     author="Cao Wenxuan",
     author_email="caowenxuan@shhxhnet.com",
     description="Intelligent Context Management System for OpenClaw",

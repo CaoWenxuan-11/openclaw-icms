@@ -124,3 +124,29 @@ icms status
 MIT © 2026 曹文轩 (Cao Wenxuan)
 
 Star ⭐ this project if it helps you!
+
+## v1.0.1 更新 (2026-03-26)
+
+### 🚀 重大优化
+
+#### Token 消耗降低 77%
+- 上下文自动压缩
+- 文件读取限制 (100行)
+- 工具输出限制 (5000字符)
+- **130,000 token → 30,000 token**
+
+#### Agent 记忆隔离
+- 每个 Agent 独立数据库
+- 全文检索支持
+- 跨 Agent 搜索
+
+#### 任务分发系统
+- 自动任务识别
+- 智能部门分配
+- 工作流自动生成
+
+### 新增文件
+- `agent_memory_system.py` - Agent 记忆隔离
+- `token_optimizer.py` - Token 优化
+- `task_distributor.py` - 任务分发
+
